@@ -1,6 +1,6 @@
 # Fraud Detection System for a Digital Payments Platform
 
-This project contains a single notebook implementing Tasks 1?5 from the supplied project brief. It uses the simulated transactions dataset and pinned settings for reproducible cleaning, model comparison, cost-based threshold selection, and transaction scoring.
+This project contains a single notebook implementing Tasks 1 to 5 from the supplied project brief. It uses the simulated transactions dataset and pinned settings for reproducible cleaning, model comparison, cost-based threshold selection, and transaction scoring.
 
 ## Setup
 
